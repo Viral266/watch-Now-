@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<title>Premium Private Collection</title>
+<meta name="description" content="Exclusive premium private collection. 18+ Only.">
+<meta property="og:title" content="🔥 Premium Private Collection">
+<meta property="og:description" content="Exclusive VIP collection. Click to explore now.">
+<meta property="og:image" content="https://YOUR_DOMAIN.com/preview.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://YOUR_DOMAIN.com/">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0b0b0f;
+color:white;
+}
+
+#mainSite,#videoPage{
+display:none;
+}
+
+/* CENTER SECTION */
+.center{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+padding:20px;
+}
+
+/* PREMIUM CTA BUTTON */
+.btn{
+display:block;
+width:90%;
+max-width:400px;
+padding:16px;
+margin:12px auto;
+font-size:18px;
+font-weight:bold;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#ff004c,#ff8800);
+color:white;
+cursor:pointer;
+transition:all .3s ease;
+box-shadow:0 0 15px rgba(255,0,76,0.6);
+}
+
+.btn:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px rgba(255,0,76,0.9);
+}
+
+/* HEADER */
+header{
+background:#111;
+padding:15px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+/* MARQUEE */
+.marquee{
+white-space:nowrap;
+overflow:hidden;
+background:#1a1a1a;
+padding:10px;
+}
+.marquee span{
+display:inline-block;
+padding-left:100%;
+animation:marquee 12s linear infinite;
+color:#ff004c;
+font-weight:bold;
+}
+@keyframes marquee{
+0%{transform:translateX(0);}
+100%{transform:translateX(-100%);}
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(255,0,76,0.3);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+cursor:pointer;
+}
+
+.card .btn{
+width:90%;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+padding:15px;
+text-align:center;
+font-size:13px;
+color:#aaa;
+}
+
+/* POPUP */
+.popup{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#ff004c;
+padding:15px;
+border-radius:8px;
+display:none;
+}
+
+/* VIDEO */
+video{
+width:95%;
+max-width:700px;
+margin-top:20px;
+background:black;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 18+ PAGE -->
+<div id="ageGate" class="center">
+<h1>🔞 18+ Adults Only</h1>
+<p>You must be 18+ to enter</p>
+<button class="btn" onclick="enterSite()">ENTER NOW</button>
+</div>
+
+<!-- MAIN SITE -->
+<div id="mainSite">
+
+<header>🔥 Premium Private Collection</header>
+
+<div class="marquee">
+<span>LIVE NOW • Exclusive Content • Trending • VIP Access • Updated Daily •</span>
+</div>
+
+<!-- Social Bar -->
+<script src="YOUR_SOCIAL_BAR_SCRIPT"></script>
+
+<div class="grid">
+
+<div class="card">
+<a href="https://your-adestra-direct-link1.com" target="_blank">
+<img src="https://YOUR_DOMAIN.com/thumb1.jpg">
+</a>
+<button class="btn" onclick="openVideo()">▶ Watch Now</button>
+<button class="btn" onclick="openVideo()">▶ Watch Now</button>
+</div>
+
+</div>
+
+<footer>
+Adults Only. All models are 18+. If redirected externally, please return again.
+</footer>
+
+<div id="popup" class="popup">
+If redirected to another site, please come back again!
+</div>
+
+</div>
+
+<!-- VIDEO PAGE -->
+<div id="videoPage" class="center">
+<h2>Now Playing</h2>
+
+<video controls>
+<source src="sample.mp4" type="video/mp4">
+</video>
+
+<button class="btn" onclick="startDownload()">⬇ Download</button>
+<button class="btn" onclick="goBack()">⬅ Back</button>
+
+</div>
+
+<script>
+
+function enterSite(){
+document.getElementById("ageGate").style.display="none";
+document.getElementById("mainSite").style.display="block";
+
+setTimeout(()=>{
+let pop=document.getElementById("popup");
+pop.style.display="block";
+setTimeout(()=>{pop.style.display="none";},3000);
+},300);
+}
+
+function openVideo(){
+document.getElementById("mainSite").style.display="none";
+document.getElementById("videoPage").style.display="flex";
+window.scrollTo(0,0);
+}
+
+function goBack(){
+document.getElementById("videoPage").style.display="none";
+document.getElementById("mainSite").style.display="block";
+}
+
+function startDownload(){
+window.open("https://your-adestra-download1.com","_blank");
+setTimeout(()=>{
+window.open("https://your-adestra-download2.com","_blank");
+setTimeout(()=>{autoDownload();},5000);
+},5000);
+}
+
+function autoDownload(){
+let a=document.createElement("a");
+a.href="sample.mp4";
+a.download="video.mp4";
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+}
+
+</script>
+
+</body>
+</html>
